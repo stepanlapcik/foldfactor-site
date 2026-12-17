@@ -1,0 +1,5 @@
+:root{color-scheme:light dark;--a:#5c40db;--b:#cc42bd}
+body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:720px;margin:0 auto;padding:40px 22px 80px}
+h1{font-size:34px;margin:0 0 4px;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+h2{margin-top:36px}nav{margin:6px 0 26px;font-size:15px}nav a{margin-right:14px}a{color:var(--a)}
+.lang{border-top:1px solid #8884;margin-top:44px;padding-top:8px}footer{margin-top:50px;font-size:14px;opacity:.7}
